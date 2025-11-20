@@ -1,0 +1,116 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="727,359" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="GitHub Desktop" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="452,336" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="d180577b-e29f-401f-84d2-e896ad31dee7" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,90" sap2010:WorkflowViewState.IdRef="Sequence_1">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-8, -8, 1382, 736" ContentHash="P5pe5lZD-k6hYd8HN64rjw" FilePath="C:\Users\019785\AppData\Local\GitHubDesktop\app-3.5.4\githubdesktop.exe" IconBase64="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" InformativeScreenshot="65a799fb0e1d46d9aa227f8c5b37e6f0.png" Reference="Vunifyp27kaOFA3JXqVB5g/XbxIL9PQlUWt9bEjukstnw" Selector="&lt;wnd app='githubdesktop.exe' cls='Chrome_WidgetWin_1' title='GitHub Desktop' /&gt;" Version="V2">
+          <uix:TargetApp.Arguments>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.Arguments>
+          <uix:TargetApp.WorkingDirectory>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.WorkingDirectory>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

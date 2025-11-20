@@ -1,0 +1,13 @@
+﻿{
+  "Name": "GitHub Desktop",
+  "Type": "Screen",
+  "Id": "XbxIL9PQlUWt9bEjukstnw",
+  "Reference": "Vunifyp27kaOFA3JXqVB5g/XbxIL9PQlUWt9bEjukstnw",
+  "ParentRef": "Vunifyp27kaOFA3JXqVB5g/rg8_uDecG0a7qNMd3UNQsQ",
+  "Created": "2025-11-20T10:08:45.2656073Z",
+  "Updated": "2025-11-20T10:08:45.2656073Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

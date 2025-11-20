@@ -1,0 +1,12 @@
+﻿{
+  "Name": "GitHub Desktop",
+  "Type": "App",
+  "Id": "puKcnokLn0iUPWV_JXeYqQ",
+  "Reference": "Vunifyp27kaOFA3JXqVB5g/puKcnokLn0iUPWV_JXeYqQ",
+  "Created": "2025-11-20T10:08:44.5794193Z",
+  "Updated": "2025-11-20T10:08:44.5794193Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
