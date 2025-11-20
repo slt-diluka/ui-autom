@@ -73,24 +73,40 @@
       <AssemblyReference>UiPath.Platform</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="727,359" sap2010:WorkflowViewState.IdRef="Sequence_2">
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="727,708" sap2010:WorkflowViewState.IdRef="Sequence_2">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="GitHub Desktop" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="452,336" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="d180577b-e29f-401f-84d2-e896ad31dee7" Version="V2">
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="GitHub Desktop" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="452,685" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="d180577b-e29f-401f-84d2-e896ad31dee7" Version="V2">
       <uix:NApplicationCard.Body>
         <ActivityAction x:TypeArguments="x:Object">
           <ActivityAction.Argument>
             <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
           </ActivityAction.Argument>
-          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,90" sap2010:WorkflowViewState.IdRef="Sequence_1">
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,439" sap2010:WorkflowViewState.IdRef="Sequence_1">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Current repository ui-a…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,194" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d180577b-e29f-401f-84d2-e896ad31dee7" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable ContentHash="lu27Y_ZY6U2AWaGq0PIN5Q" DesignTimeRectangle="8, 36, 250, 49" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;ctrl name='GitHub Desktop' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Current repository ui-autom' role='push button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Current repository ui-autom' /&gt;" Guid="38a69ac2-6f1d-42e1-95b2-2a48a863b0bb" InformativeScreenshot="05b24e68388566c338819cc8772de565.png" Reference="Vunifyp27kaOFA3JXqVB5g/fC1kRw5ITkG-VZXjnaf3Dw" ScopeSelectorArgument="&lt;wnd app='githubdesktop.exe' cls='Chrome_WidgetWin_1' title='GitHub Desktop' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target CVScreenId="4f2a2fdf-6d98-4552-8f8b-9ac8e0e91939" CvTextArea="42, 63, 53, 11" CvTextArgument="ui-autom" CvType="Text" DesignTimeRectangle="44, 60, 51, 16" ElementType="Text" FuzzySelectorArgument="&lt;ctrl name='GitHub Desktop' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Current repository ui-autom' role='push button' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='ui-autom' role='text' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='ui-autom' /&gt;" Guid="1003fd06-f625-4aa6-9d9b-1738cf274ed8" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Copy the full SHA'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,185" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d180577b-e29f-401f-84d2-e896ad31dee7" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable CVScreenId="acf16afd-3d73-483f-a297-cc651e55aad0" ContentHash="36SLTh73qU6Kux_Flhxnsw" CvElementArea="410, 123, 16, 15" CvType="Icon" DesignTimeRectangle="410, 121, 17, 17" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='GitHub Desktop' role='document' /&gt;&lt;ctrl name='Copy the full SHA' role='push button' /&gt;" Guid="eaec241a-ba22-41b5-b464-ad5070bb9176" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABUAAAAVCAYAAACpF6WWAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAC7SURBVDhPY1DR1PtPbcyALkANPGoopiClmP6GxiWn/z934fL/Q0dPYOCde/ZjqCfK0O6+Sf+j41MwxEEYZDC6GAzTz9CMnIL/ja0d1DX0zPmL/30CQ6lnqKqW/v+DR46D2TQxtKmt839rZ8//yNhEDHzqzHkMw4gy1Mza4X9Hz4T/vROnYOC0rDwMw3AaCsIHDh3FEAsIifjf3NaFIY4NYzX0xq07GIn9/KUr/6vrmzHUYsNYDaUUj3BDAZpd0/BXZ2M/AAAAAElFTkSuQmCC" InformativeScreenshot="19d7875ed407c382c66d7a93a5e4e5db.png" Reference="Vunifyp27kaOFA3JXqVB5g/AC3sY9rzIUKhEv21BehFEA" ScopeSelectorArgument="&lt;wnd app='githubdesktop.exe' cls='Chrome_WidgetWin_1' title='GitHub Desktop' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
           </Sequence>
         </ActivityAction>
       </uix:NApplicationCard.Body>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Copy the full SHA",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "AC3sY9rzIUKhEv21BehFEA",
+  "Reference": "Vunifyp27kaOFA3JXqVB5g/AC3sY9rzIUKhEv21BehFEA",
+  "ParentRef": "Vunifyp27kaOFA3JXqVB5g/XbxIL9PQlUWt9bEjukstnw",
+  "Created": "2025-11-20T10:18:56.0892404Z",
+  "Updated": "2025-11-20T10:18:56.0892404Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

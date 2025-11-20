@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="36SLTh73qU6Kux_Flhxnsw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="acf16afd-3d73-483f-a297-cc651e55aad0" CvElementArea="410, 123, 16, 15" CvType="Icon" DesignTimeRectangle="410, 121, 17, 17" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='GitHub Desktop' role='document' /&gt;&lt;ctrl name='Copy the full SHA' role='push button' /&gt;" Guid="eaec241a-ba22-41b5-b464-ad5070bb9176" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABUAAAAVCAYAAACpF6WWAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAC7SURBVDhPY1DR1PtPbcyALkANPGoopiClmP6GxiWn/z934fL/Q0dPYOCde/ZjqCfK0O6+Sf+j41MwxEEYZDC6GAzTz9CMnIL/ja0d1DX0zPmL/30CQ6lnqKqW/v+DR46D2TQxtKmt839rZ8//yNhEDHzqzHkMw4gy1Mza4X9Hz4T/vROnYOC0rDwMw3AaCsIHDh3FEAsIifjf3NaFIY4NYzX0xq07GIn9/KUr/6vrmzHUYsNYDaUUj3BDAZpd0/BXZ2M/AAAAAElFTkSuQmCC" ScopeSelectorArgument="&lt;wnd app='githubdesktop.exe' cls='Chrome_WidgetWin_1' title='GitHub Desktop' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="19d7875ed407c382c66d7a93a5e4e5db.png" xmlns="">0tAM-AS8SeEWLMDftSQ7XBw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
